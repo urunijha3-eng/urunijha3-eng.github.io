@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.urunijha3_eng.twa",
+      "sha256_cert_fingerprints": [
+        "1F:BD:14:BC:6F:14:03:66:4F:78:B1:9A:EF:7D:3F:C5:28:E5:3B:37:9A:2F:90:1A:9F:4E:78:72:E6:D9:C4:2C"
+      ]
+    }
+  }
+]
